@@ -1,0 +1,217 @@
+Microsoft Windows [versão 10.0.26200.9457]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\gabri>dir
+ O volume na unidade C é Windows-SSD
+ O Número de Série do Volume é 168E-93FB
+
+ Pasta de C:\Users\gabri
+
+06/09/2026  10:51    <DIR>          .
+29/01/2026  19:56    <DIR>          ..
+28/08/2026  21:55    <DIR>          .config
+28/08/2026  21:52    <DIR>          .eclipse
+28/08/2026  21:22               102 .gitconfig
+20/08/2026  19:48    <DIR>          .jdks
+20/08/2026  19:55    <DIR>          .junie
+28/08/2026  21:25                26 .lesshst
+11/09/2026  20:04    <DIR>          .p2
+29/01/2026  20:28    <DIR>          ansel
+28/08/2026  21:55    <DIR>          aula-git-github
+29/01/2026  19:39    <DIR>          Contacts
+29/01/2026  19:46    <DIR>          Documents
+17/09/2026  20:23    <DIR>          Downloads
+28/08/2026  21:47    <DIR>          eclipse
+29/01/2026  19:39    <DIR>          Favorites
+20/08/2026  21:00    <DIR>          IdeaProjects
+29/01/2026  19:39    <DIR>          Links
+29/01/2026  19:39    <DIR>          Music
+17/09/2026  21:45    <DIR>          OneDrive
+29/01/2026  19:39    <DIR>          Saved Games
+29/01/2026  19:56    <DIR>          Searches
+05/08/2026  20:00    <DIR>          Videos
+               2 arquivo(s)            128 bytes
+              21 pasta(s)   264.692.416.512 bytes disponíveis
+
+C:\Users\gabri>git
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+C:\Users\gabri>git -help
+unknown option: -help
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+C:\Users\gabri>git -help clone
+unknown option: -help
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+C:\Users\gabri>git help clone
+
+C:\Users\gabri>git clone https://github.com/gabrielsilvatr1m001-sudo/gqs-cm-2026-2-Gabriel-SC
+Cloning into 'gqs-cm-2026-2-Gabriel-SC'...
+remote: Enumerating objects: 4, done.
+remote: Counting objects: 100% (4/4), done.
+remote: Compressing objects: 100% (4/4), done.
+remote: Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (4/4), done.
+
+C:\Users\gabri>dir
+ O volume na unidade C é Windows-SSD
+ O Número de Série do Volume é 168E-93FB
+
+ Pasta de C:\Users\gabri
+
+17/09/2026  22:09    <DIR>          .
+29/01/2026  19:56    <DIR>          ..
+28/08/2026  21:55    <DIR>          .config
+28/08/2026  21:52    <DIR>          .eclipse
+28/08/2026  21:22               102 .gitconfig
+20/08/2026  19:48    <DIR>          .jdks
+20/08/2026  19:55    <DIR>          .junie
+28/08/2026  21:25                26 .lesshst
+11/09/2026  20:04    <DIR>          .p2
+29/01/2026  20:28    <DIR>          ansel
+28/08/2026  21:55    <DIR>          aula-git-github
+29/01/2026  19:39    <DIR>          Contacts
+29/01/2026  19:46    <DIR>          Documents
+17/09/2026  20:23    <DIR>          Downloads
+28/08/2026  21:47    <DIR>          eclipse
+29/01/2026  19:39    <DIR>          Favorites
+17/09/2026  22:09    <DIR>          gqs-cm-2026-2-Gabriel-SC
+20/08/2026  21:00    <DIR>          IdeaProjects
+29/01/2026  19:39    <DIR>          Links
+29/01/2026  19:39    <DIR>          Music
+17/09/2026  21:45    <DIR>          OneDrive
+29/01/2026  19:39    <DIR>          Saved Games
+29/01/2026  19:56    <DIR>          Searches
+05/08/2026  20:00    <DIR>          Videos
+               2 arquivo(s)            128 bytes
+              22 pasta(s)   264.688.926.720 bytes disponíveis
+
+C:\Users\gabri> cd  gqs-cm-2026-2-Gabriel-SC
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC> git config user.name "GabrielS"
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC> git config user.email "gabrielfacul25@gmail.com"
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>]git config --local --list
+']git' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git config --local --list
+core.repositoryformatversion=0
+core.filemode=false
+core.bare=false
+core.logallrefupdates=true
+core.symlinks=false
+core.ignorecase=true
+remote.origin.url=https://github.com/gabrielsilvatr1m001-sudo/gqs-cm-2026-2-Gabriel-SC
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+branch.main.remote=origin
+branch.main.merge=refs/heads/main
+user.name=GabrielS
+user.email=gabrielfacul25@gmail.com
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .metadata/
+        tarefa01.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git add tarefa01.txt
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   tarefa01.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .metadata/
+
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git help comit
+fatal: 'C:/Program Files/Git/mingw64/share/doc/git-doc/gitcomit.html': documentation file not found.
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git help commit
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git commit -m "feature: push direto na main sem protecao"
+[main 40ecfc5] feature: push direto na main sem protecao
+ 1 file changed, 1 insertion(+)
+ create mode 100644 tarefa01.txt
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git push origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 376 bytes | 376.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/gabrielsilvatr1m001-sudo/gqs-cm-2026-2-Gabriel-SC
+   4c07b31..40ecfc5  main -> main
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>

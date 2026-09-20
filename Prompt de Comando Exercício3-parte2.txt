@@ -1,0 +1,195 @@
+Microsoft Windows [versão 10.0.26200.9457]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\gabri>dir
+ O volume na unidade C é Windows-SSD
+ O Número de Série do Volume é 168E-93FB
+
+ Pasta de C:\Users\gabri
+
+17/09/2026  22:28    <DIR>          .
+29/01/2026  19:56    <DIR>          ..
+28/08/2026  21:55    <DIR>          .config
+17/09/2026  22:28    <DIR>          .copilot
+28/08/2026  21:52    <DIR>          .eclipse
+28/08/2026  21:22               102 .gitconfig
+20/08/2026  19:48    <DIR>          .jdks
+20/08/2026  19:55    <DIR>          .junie
+17/09/2026  22:19                26 .lesshst
+17/09/2026  22:21    <DIR>          .p2
+17/09/2026  22:28    <DIR>          .vscode
+17/09/2026  22:27    <DIR>          .vscode-shared
+29/01/2026  20:28    <DIR>          ansel
+28/08/2026  21:55    <DIR>          aula-git-github
+29/01/2026  19:39    <DIR>          Contacts
+29/01/2026  19:46    <DIR>          Documents
+17/09/2026  22:26    <DIR>          Downloads
+28/08/2026  21:47    <DIR>          eclipse
+29/01/2026  19:39    <DIR>          Favorites
+17/09/2026  22:32    <DIR>          gqs-cm-2026-2-Gabriel-SC
+20/08/2026  21:00    <DIR>          IdeaProjects
+29/01/2026  19:39    <DIR>          Links
+29/01/2026  19:39    <DIR>          Music
+20/09/2026  15:02    <DIR>          OneDrive
+29/01/2026  19:39    <DIR>          Saved Games
+29/01/2026  19:56    <DIR>          Searches
+05/08/2026  20:00    <DIR>          Videos
+               2 arquivo(s)            128 bytes
+              25 pasta(s)   262.652.080.128 bytes disponíveis
+
+C:\Users\gabri>cd gqs-cm-2026-2-Gabriel-SC
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .metadata/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git checkout -b feature/nova-funcionalidade
+Switched to a new branch 'feature/nova-funcionalidade'
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git status
+On branch feature/nova-funcionalidade
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .metadata/
+        tarefa02.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git add tarefa02.txt
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git status
+On branch feature/nova-funcionalidade
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   tarefa02.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .metadata/
+
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git help
+usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]
+           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]
+           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]
+           <command> [<args>]
+
+These are common Git commands used in various situations:
+
+start a working area (see also: git help tutorial)
+   clone      Clone a repository into a new directory
+   init       Create an empty Git repository or reinitialize an existing one
+
+work on the current change (see also: git help everyday)
+   add        Add file contents to the index
+   mv         Move or rename a file, a directory, or a symlink
+   restore    Restore working tree files
+   rm         Remove files from the working tree and from the index
+
+examine the history and state (see also: git help revisions)
+   bisect     Use binary search to find the commit that introduced a bug
+   diff       Show changes between commits, commit and working tree, etc
+   grep       Print lines matching a pattern
+   log        Show commit logs
+   show       Show various types of objects
+   status     Show the working tree status
+
+grow, mark and tweak your common history
+   backfill   Download missing objects in a partial clone
+   branch     List, create, or delete branches
+   commit     Record changes to the repository
+   history    EXPERIMENTAL: Rewrite history
+   merge      Join two or more development histories together
+   rebase     Reapply commits on top of another base tip
+   reset      Set `HEAD` or the index to a known state
+   switch     Switch branches
+   tag        Create, list, delete or verify tags
+
+collaborate (see also: git help workflows)
+   fetch      Download objects and refs from another repository
+   pull       Fetch from and integrate with another repository or a local branch
+   push       Update remote refs along with associated objects
+
+'git help -a' and 'git help -g' list available subcommands and some
+concept guides. See 'git help <command>' or 'git help <concept>'
+to read about a specific subcommand or concept.
+See 'git help git' for an overview of the system.
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git help commit
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git commite -m "feat: adciona tarefa 02 de GabrielS via branch feature"
+git: 'commite' is not a git command. See 'git --help'.
+
+The most similar command is
+        commit
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>commit -m "feat: aciona tarefa 02 de GabrielS via branch feature"
+'commit' não é reconhecido como um comando interno
+ou externo, um programa operável ou um arquivo em lotes.
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git commit -m "feat: adciona tarefa 02 de GabrielS via branch feature"
+[feature/nova-funcionalidade 43733b7] feat: adciona tarefa 02 de GabrielS via branch feature
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 tarefa02.txt
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git status
+On branch feature/nova-funcionalidade
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .metadata/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git add tarefa02.txt
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git commit -m "feat: adciona tarefa 02 de GabrielS via branch feature"
+On branch feature/nova-funcionalidade
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .metadata/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git push origin feature/nova-funcionalidade
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 300 bytes | 300.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature/nova-funcionalidade' on GitHub by visiting:
+remote:      https://github.com/gabrielsilvatr1m001-sudo/gqs-cm-2026-2-Gabriel-SC/pull/new/feature/nova-funcionalidade
+remote:
+To https://github.com/gabrielsilvatr1m001-sudo/gqs-cm-2026-2-Gabriel-SC
+ * [new branch]      feature/nova-funcionalidade -> feature/nova-funcionalidade
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>git pull
+remote: Enumerating objects: 1, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 1 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (1/1), 932 bytes | 103.00 KiB/s, done.
+From https://github.com/gabrielsilvatr1m001-sudo/gqs-cm-2026-2-Gabriel-SC
+   40ecfc5..2cda119  main       -> origin/main
+Updating 40ecfc5..2cda119
+Fast-forward
+ tarefa02.txt | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 tarefa02.txt
+
+C:\Users\gabri\gqs-cm-2026-2-Gabriel-SC>
